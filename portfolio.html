@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mohit | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 22px;
+            color: #38bdf8;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 80px 50px;
+        }
+
+        .hero {
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #38bdf8;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 28px;
+            color: #38bdf8;
+        }
+
+        .skills, .projects, .achievements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #334155;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            nav ul {
+                display: none;
+                flex-direction: column;
+                background: #1e293b;
+                position: absolute;
+                right: 0;
+                top: 60px;
+                width: 200px;
+                padding: 20px;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            nav ul li {
+                margin: 15px 0;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mohit</h1>
+    <nav>
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Hello, I'm <span>Mohit</span></h2>
+    <p>MSc (Computer Science) - 2027 Passout</p>
+    <p>Full Stack Developer | Problem Solver | Tech Enthusiast</p>
+    <a href="#contact" class="btn">Contact Me</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        I am a passionate Computer Science postgraduate skilled in building responsive
+        and scalable web applications using modern technologies like React.js,
+        Node.js and MongoDB. I love solving real-world problems through code.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">React.js</div>
+        <div class="card">Node.js</div>
+        <div class="card">MongoDB</div>
+        <div class="card">C</div>
+        <div class="card">C++</div>
+        <div class="card">Python</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Neer Water Quality App</h3>
+            <p>A web app that monitors and analyzes water quality data.</p>
+        </div>
+        <div class="card">
+            <h3>Talent Bridge - Job Portal</h3>
+            <p>A job portal connecting recruiters with job seekers.</p>
+        </div>
+        <div class="card">
+            <h3>Stock Market Analyzer</h3>
+            <p>A stock analysis tool with real-time market insights.</p>
+        </div>
+    </div>
+</section>
+
+<section id="achievements">
+    <h2 class="section-title">Achievements</h2>
+    <div class="achievements">
+        <div class="card">Nirma University - Hackathon Participant</div>
+        <div class="card">Smart India Hackathon Participant</div>
+        <div class="card">Various Technical Competitions</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p style="text-align:center;">Email: mohit@email.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Mohit | All Rights Reserved</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("menu").classList.toggle("active");
+    }
+</script>
+
+</body>
+</html>
